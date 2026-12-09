@@ -69,7 +69,7 @@ function handleProjectileCollisions() {
     for (var j = 0; j < projectiles.length; j++) {
       var currentProjectile = projectiles[j];
       if (isCollidingWithProjectile(currentProjectile, currentObject) === true) {
-        handleProjectileObjectCollision(i, j);
+        handleProjectileObjectCollision(j, i);
       }
     }
   }
@@ -92,10 +92,11 @@ function triggerLevelTransition() {
   currentLevelIndex += 1;
   gameObjects = [];
 
-  if (currentLevelIndex >= levels.length) {
+  if (currentLevelIndex >= LEVELS.length) {
     player.winConditionMet = true;
   } else {
-    currentLevel = levels[currentLevelIndex];
+    currentLevel = LEVELS[currentLevelIndex];
     generateLevel();
   }
 }
+
