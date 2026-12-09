@@ -3,11 +3,16 @@
 const LEVELS = [
   {
     name: "Level 1",
-    speed: 2,
+    speed: 3,
     gameObjects: [
-      { type: "obstacle", kind: "spikes", x: 500, y: groundY },
+      { type: "obstacle", kind: "spikes", x: 400, y: groundY },
+      { type: "obstacle", kind: "spikes", x: 600, y: groundY },
+      { type: "obstacle", kind: "spikes", x: 800, y: groundY },
       { type: "enemy", kind: "bug", x: 2200, y: groundY },
+      { type: "enemy", kind: "bug", x: 2800, y: groundY },
+      { type: "enemy", kind: "bug", x: 2000, y: groundY },
       { type: "powerup", kind: "healthUp", x: 200, y: groundY - 50 },
+      { type: "powerup", kind: "healthUp", x: 2300, y: groundY - 50 },
       {
         type: "platform",
         kind: "basicPlatform",
@@ -36,11 +41,72 @@ const LEVELS = [
   },
   {
     name: "Level 2",
-    speed: 3,
+    speed: 2.75,
     gameObjects: [
       { type: "obstacle", kind: "spikes", x: 1600, y: groundY },
-      { type: "enemy", kind: "bug", x: 1600, y: groundY },
+      { type: "enemy", kind: "bug", x: 1900, y: groundY },
+      { type: "enemy", kind: "bug", x: 2100, y: groundY },
+      { type: "enemy", kind: "bug", x: 2330, y: groundY },
+      { type: "enemy", kind: "bug", x: 1810, y: groundY },
+      { type: "enemy", kind: "bug", x: 2800, y: groundY },
       { type: "powerup", kind: "healthUp", x: 1600, y: groundY - 50 },
+      { type: "powerup", kind: "healthUp", x: 1720, y: groundY - 50 },
+      { type: "powerup", kind: "healthUp", x: 1980, y: groundY - 50 },
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 800,
+        y: groundY - 100,
+        contactHealthChange: -5,
+      },
+      { type: "platform", kind: "basicPlatform", x: 600, y: groundY - 60 },
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 1000,
+        y: groundY - 40,
+        contactHealthChange: - 30,
+      },
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 1200,
+        y: groundY - 80,
+        hp: 0,
+      },
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 1300,
+        y: groundY - 100,
+        contactHealthChange: -5,
+      },
+
+      { type: "goal", kind: "flag", x: 2900, y: groundY },
+    ],
+  },
+  {
+    name: "Level 3",
+    speed: 4,
+    gameObjects: [
+      { type: "obstacle", kind: "spikes", x: 400, y: groundY },
+      { type: "obstacle", kind: "spikes", x: 1000, y: groundY },
+      { type: "obstacle", kind: "spikes", x: 1100, y: groundY },
+      { type: "obstacle", kind: "spikes", x: 1300, y: groundY },
+      { type: "obstacle", kind: "spikes", x: 1500, y: groundY },
+      { type: "obstacle", kind: "spikes", x: 1700, y: groundY },
+      { type: "obstacle", kind: "spikes", x: 1900, y: groundY },
+      { type: "enemy", kind: "bug", x: 2200, y: groundY },
+      { type: "enemy", kind: "bug", x: 2300, y: groundY },
+      { type: "enemy", kind: "bug", x: 2400, y: groundY },
+      { type: "enemy", kind: "bug", x: 2450, y: groundY },
+      { type: "enemy", kind: "bug", x: 2500, y: groundY },
+      { type: "enemy", kind: "bug", x: 2700, y: groundY },
+      { type: "powerup", kind: "healthUp", x: 1900, y: groundY - 50 },
+      { type: "powerup", kind: "healthUp", x: 1420, y: groundY - 50 },
+      { type: "powerup", kind: "healthUp", x: 2000, y: groundY },
+      { type: "powerup", kind: "healthUp", x: 2070, y: groundY - 50 },
+      { type: "powerup", kind: "healthUp", x: 2900, y: groundY - 50 },
       {
         type: "platform",
         kind: "basicPlatform",
@@ -63,10 +129,24 @@ const LEVELS = [
         y: groundY - 80,
         hp: 0,
       },
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 1400,
+        y: groundY - 60,
+        hp: 0,
+      },
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 1600,
+        y: groundY - 40,
+        hp: 0,
+      },
 
-      { type: "goal", kind: "flag", x: 2250, y: groundY },
+      { type: "goal", kind: "flag", x: 4000, y: groundY },
     ],
-  },
+  }
 ];
 
 let currentLevel = LEVELS[0];
