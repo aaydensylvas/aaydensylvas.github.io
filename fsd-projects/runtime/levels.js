@@ -1,6 +1,6 @@
 // === LEVELS DEFINITIONS ===
 // TODOs 7, 11, and 12 will require changes to this section
-const LEVELS = [
+const levels = [
   {
     name: "Level 1",
     speed: 2,
